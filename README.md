@@ -3,6 +3,8 @@
 An interactive Power BI dashboard tracking and visualizing key business metrics like Total Sales, Average Items, and Ratings for Blinkit.
 
 ##  Live Demo / Project Walkthrough
+<img width="1893" height="1023" alt="Blinki_Dashboard" src="https://github.com/user-attachments/assets/272a9810-69dc-46e3-8042-985c4364db80" />
+
 
 ## Tools & Technologies Used
 - **Business Intelligence Tool:** Power BI Desktop
